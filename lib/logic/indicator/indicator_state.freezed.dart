@@ -210,7 +210,7 @@ return $default(_that.isOpen,_that.isHiringOpen,_that.step,_that.isMuted,_that.d
 
 
 class _IndicatorState extends IndicatorState {
-  const _IndicatorState({this.isOpen = true, this.isHiringOpen = false, this.step = 0, this.isMuted = false, this.dodgerStyle}): super._();
+  const _IndicatorState({this.isOpen = false, this.isHiringOpen = false, this.step = 0, this.isMuted = false, this.dodgerStyle}): super._();
   
 
 @override@JsonKey() final  bool isOpen;

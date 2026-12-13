@@ -12,8 +12,6 @@ class IntroDialog extends StatelessComponent {
     final logic = context.read(indicatorLogic.notifier);
     final isOpen = context.watch(indicatorLogic.select((state) => state.isOpen));
 
-    print('IntroDialog build: isOpen=$isOpen');
-
     return div(
       id: 'introOverlay',
       classes: isOpen ? 'dlg-overlay open' : 'dlg-overlay',

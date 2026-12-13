@@ -71,6 +71,11 @@ class IndicatorLogic extends BaseLogic<IndicatorState> {
     changeState((current) => current.copyWith(isOpen: false));
   }
 
+  void open() {
+    if (state.isOpen) return;
+    changeState((current) => current.copyWith(isOpen: true));
+  }
+
   void handleEscape() {
     if (state.isOpen) close();
   }

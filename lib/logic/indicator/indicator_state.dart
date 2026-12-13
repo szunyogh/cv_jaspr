@@ -6,7 +6,7 @@ part 'indicator_state.freezed.dart';
 abstract class IndicatorState with _$IndicatorState {
   const IndicatorState._();
   const factory IndicatorState({
-    @Default(true) bool isOpen,
+    @Default(false) bool isOpen,
     @Default(false) bool isHiringOpen,
     @Default(0) int step,
     @Default(false) bool isMuted,

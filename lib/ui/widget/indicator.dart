@@ -23,8 +23,12 @@ class _IndicatorWidgetState extends State<IndicatorWidget> {
     super.initState();
     if (!kIsWeb) return;
 
+    final logic = context.read(indicatorLogic.notifier);
+
+    context.binding.addPostFrameCallback(() => logic.open());
+
     _keySub = web.EventStreamProviders.keyDownEvent.forTarget(web.document).listen((e) {
-      if (e.key == 'Escape') context.read(indicatorLogic.notifier).handleEscape();
+      if (e.key == 'Escape') logic.handleEscape();
     });
   }
 
