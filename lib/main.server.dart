@@ -5,17 +5,8 @@ import 'package:jaspr_riverpod/jaspr_riverpod.dart';
 
 import 'main.server.options.dart';
 
-const _stylesheets = [
-  'css/variables.css',
-  'css/base.css',
-  'css/layout.css',
-  'css/profile.css',
-  'css/code.css',
-  'css/drawer.css',
-  'css/dialog.css',
-  'css/confetti.css',
-  'css/game-link.css',
-];
+// ignore: unused_import
+import 'package:cv_jaspr/ui/theme/theme.dart';
 
 void main() {
   Jaspr.initializeApp(
@@ -33,7 +24,7 @@ void main() {
           href: 'favicon.svg',
           attributes: const {'type': 'image/svg+xml'},
         ),
-        for (final css in _stylesheets) link(rel: 'stylesheet', href: css),
+        link(rel: 'stylesheet', href: 'styles/animations.css'),
       ],
       body: const ProviderScope(child: App()),
     ),

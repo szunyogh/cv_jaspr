@@ -18,24 +18,4 @@ class AppState extends State<App> {
       const IndicatorWidget(),
     ]);
   }
-
-  //@css
-  //static List<StyleRule> get styles => [
-  //  css('.main', [
-  //    // The '&' refers to the parent selector of a nested style rules.
-  //    css('&').styles(
-  //      display: .flex,
-  //      height: 100.vh,
-  //      flexDirection: .row,
-  //      flexWrap: .wrap,
-  //    ),
-  //    css('section').styles(
-  //      display: .flex,
-  //      flexDirection: .column,
-  //      justifyContent: .center,
-  //      alignItems: .center,
-  //      flex: Flex(grow: 1, shrink: 0, basis: 400.px),
-  //    ),
-  //  ]),
-  //];
 }
