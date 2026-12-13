@@ -25,6 +25,7 @@ void main() {
   runApp(
     Document(
       title: 'Szunyogh Tamás - CV',
+      base: '/cv_jaspr/',
       meta: const {'theme-color': '#1e1e2e'},
       head: [
         link(
