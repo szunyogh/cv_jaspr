@@ -3,7 +3,12 @@ import 'package:jaspr/dom.dart';
 class BaseStyles {
   @css
   static List<StyleRule> get styles => [
-    css('html').styles(raw: {'-webkit-text-size-adjust': '100%'}),
+    css('html').styles(
+      raw: {
+        '-webkit-text-size-adjust': '100%',
+        'scroll-behavior': 'smooth',
+      },
+    ),
     css('body').styles(
       raw: {
         'margin': '0',

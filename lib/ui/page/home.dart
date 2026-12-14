@@ -1,4 +1,5 @@
 import 'package:cv_jaspr/logic/home/home_logic.dart';
+import 'package:cv_jaspr/ui/widget/game_frame.dart';
 import 'package:cv_jaspr/ui/widget/main_content.dart';
 import 'package:cv_jaspr/ui/widget/sidebar.dart';
 import 'package:jaspr/dom.dart';
@@ -66,7 +67,10 @@ class _HomePageState extends State<HomePage> {
           ]),
           const SidebarWidget(),
         ]),
-        div(classes: 'main-content', [const MainContentWidget()]),
+        div(classes: 'main-content', [
+          const MainContentWidget(),
+          const GameFrame(),
+        ]),
       ]),
     ]);
   }

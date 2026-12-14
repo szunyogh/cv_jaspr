@@ -11,8 +11,7 @@ class MainContentWidget extends StatelessComponent {
     return div([
       a(
         classes: 'game-link',
-        href: 'game/',
-        attributes: const {'target': '_blank', 'rel': 'noopener'},
+        href: '#game',
         [
           .text('🎮 Unatkozol a munkában? Tessék, egy játék.'),
           small([.text('// game.dart: bugok, spagettikód és egy szunyog')]),

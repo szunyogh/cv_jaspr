@@ -14,6 +14,7 @@ import 'package:cv_jaspr/ui/theme/game_link.dart' as _game_link;
 import 'package:cv_jaspr/ui/theme/layout.dart' as _layout;
 import 'package:cv_jaspr/ui/theme/profile.dart' as _profile;
 import 'package:cv_jaspr/ui/theme/variables.dart' as _variables;
+import 'package:cv_jaspr/ui/widget/game_frame.dart' as _game_frame;
 import 'package:cv_jaspr/ui/widget/indicator.dart' as _indicator;
 
 /// Default [ServerOptions] for use with your Jaspr project.
@@ -49,5 +50,6 @@ ServerOptions get defaultServerOptions => ServerOptions(
     ..._layout.LayoutStyles.styles,
     ..._profile.ProfileStyles.styles,
     ..._variables.ThemeVariables.styles,
+    ..._game_frame.GameFrame.styles,
   ],
 );
